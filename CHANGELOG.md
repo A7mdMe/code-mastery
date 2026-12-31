@@ -11,7 +11,7 @@
 - Added scenario CM-13 for untrusted repository content and secrets.
 - Added the MIT License and a donation section.
 
-Validation: package structure checked. Tested by the maintainer on Codex, where it worked efficiently. No measured benchmark results are published yet.
+Validation: package structure checked. Tested by the maintainer on Codex, including the scenarios in `evaluations/`, where it worked efficiently. No scores are published yet.
 
 ## 1.0.0 — 2026-11-27
 

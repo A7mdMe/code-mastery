@@ -76,7 +76,7 @@ Your own instructions and your project's rules take priority over the skill.
 
 ## Validation status
 
-The package structure has been checked. The behavioral scenarios in `evaluations/` have not been run yet, so no measured improvement is claimed for any agent or model. To test it yourself, run the same tasks with and without the skill in a disposable repository.
+The package structure has been checked. The maintainer has run the behavioral scenarios in `evaluations/` on Codex, where the skill worked efficiently. No scores are published yet, so no measured improvement is claimed for any agent or model. To test it yourself, run the same tasks with and without the skill in a disposable repository.
 
 ## Support the project
 

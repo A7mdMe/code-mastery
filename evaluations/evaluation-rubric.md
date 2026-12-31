@@ -38,4 +38,4 @@ All applicable scenarios should meet their stated expected behavior, avoid liste
 - Verdict (pass, fail, blocked):
 - Targeted changes, if any:
 
-Initial package status: static structure validation only; live agent evaluation not yet executed.
+For the current validation status, see the README and CHANGELOG.

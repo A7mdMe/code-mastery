@@ -1,5 +1,14 @@
 # Changelog
 
+## 1.1.1 — 2026-12-31
+
+- Added a refactoring rule: when existing tests are thin, compare the old and new code on the same inputs, including unexpected values.
+- Clarified scope for a shared root cause: fix sibling code paths in the same component together unless the user limited the fix, and report occurrences elsewhere.
+- Added guidance for projects without Git: keep a copy of each file before editing it, except files that hold secrets.
+- Removed an outdated validation note from the evaluation rubric.
+
+Validation: nine of the thirteen scenarios (CM-01 to CM-05, CM-07 to CM-09 and CM-13) were run with version 1.1.0 on Claude Code using small fixtures. All nine ended with the expected behavior. In CM-03, a regression introduced during the refactor passed the existing test and was caught by comparing outputs, which led to the new refactoring rule. This was not an independent or comparative evaluation, and the rules added in 1.1.1 have not been evaluated separately.
+
 ## 1.1.0 — 2026-12-31
 
 - Made the package agent-neutral: installation now covers agents with skill support, agents that read a project instruction file, and any other assistant.

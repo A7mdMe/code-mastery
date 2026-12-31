@@ -6,6 +6,7 @@ The skill supplies methodology, not permission. Explicit user scope and approved
 |---|---|
 | Names, local implementation, routine tests, code style within conventions | Decide independently. |
 | Root-cause fix and necessary affected callers within scope | Execute independently if compatible with approved behavior. |
+| Same root cause in sibling code paths of the same component | Fix together unless the user limited the fix; report occurrences elsewhere. |
 | Minor existing dependency usage | Follow project conventions and scope. |
 | Material new dependency, external service, cost or operational obligation | Explain necessity and obtain approval unless already delegated. |
 | Material architecture, public contract, business rule or data policy change | Obtain approval unless explicitly authorized. |

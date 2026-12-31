@@ -1,4 +1,4 @@
-# Code Mastery v1.1.0
+# Code Mastery v1.1.1
 
 An open-source engineering skill for AI coding agents. It helps an agent understand the request, make the smallest sound change, verify it in proportion to risk, and stop.
 
@@ -76,7 +76,7 @@ Your own instructions and your project's rules take priority over the skill.
 
 ## Validation status
 
-The package structure has been checked. The maintainer has used the skill and everything in it efficiently for more than a month, starting with version 1.0.0, and has run the behavioral scenarios in `evaluations/` on Codex. No scores are published yet, so no measured improvement is claimed for any agent or model. To test it yourself, run the same tasks with and without the skill in a disposable repository.
+The package structure has been checked. The maintainer has used the skill and everything in it efficiently for more than a month, starting with version 1.0.0, and has run the behavioral scenarios in `evaluations/` on Codex. Nine of the thirteen scenarios were also run with version 1.1.0 on Claude Code using small fixtures, without a comparison run that left the skill out. No scores are published yet, so no measured improvement is claimed for any agent or model. To test it yourself, run the same tasks with and without the skill in a disposable repository.
 
 ## Support the project
 

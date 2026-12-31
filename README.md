@@ -82,13 +82,11 @@ The package structure has been checked. The behavioral scenarios in `evaluations
 
 Code Mastery is free. If it helps you, you can support its development with a cryptocurrency donation.
 
-<!-- MAINTAINER: replace every YOUR_..._ADDRESS value before publishing, and delete the rows you do not use. -->
-
 | Currency | Network | Address |
 |---|---|---|
-| USDT | Tron (TRC-20) | `YOUR_USDT_TRC20_ADDRESS` |
-| BTC | Bitcoin | `YOUR_BTC_ADDRESS` |
-| ETH | Ethereum (ERC-20) | `YOUR_ETH_ADDRESS` |
+| USDT | Tron (TRC-20) | `TNTAzxMSVEVoFNccmeHEZd71WDXsTfLVwY` |
+| BTC | Bitcoin | `bc1quzqg95vjlwtn6adnq8enyxu925z47f5c94wa2f` |
+| ETH | Ethereum (ERC-20) | `0x18f9aD4D7A997b16B8063D5CB3e85d4d16aA68dA` |
 
 Send each currency only on the network shown. Crypto transfers cannot be reversed, so check the full address before you send. Donations are voluntary and do not buy support, features or a different license.
 
